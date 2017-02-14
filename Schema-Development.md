@@ -1,5 +1,3 @@
-# Schema Development
-
 The schema needs to be committed with 2 spaces, not tabs. To configure XMLSpy to do this automatically follow the instructions below:
 
 1) Open the schema in XMLSpy
